@@ -14,5 +14,7 @@
   },
   "devDependencies": {
     "@hyperswarm/secret-stream": "6.9.2"
-  }
+  },
+  "status": "unknown",
+  "pending": []
 }
